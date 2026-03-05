@@ -1,0 +1,167 @@
+{
+  "app": {
+    "title": "Clipboard Wizard",
+    "description": "Studio de transformation de texte hors-ligne"
+  },
+  "nav": {
+    "workspace": "Espace de travail",
+    "macros": "Macros",
+    "templates": "Templates"
+  },
+  "workspace": {
+    "input": {
+      "title": "Entr\u00e9e",
+      "placeholder": "Collez ou tapez votre texte ici...",
+      "paste": "Coller depuis le presse-papier",
+      "clear": "Effacer"
+    },
+    "output": {
+      "title": "Sortie",
+      "copy": "Copier la sortie",
+      "download": "T\u00e9l\u00e9charger",
+      "copied": "Copi\u00e9 !",
+      "empty": "Appliquez une transformation ou ex\u00e9cutez un pipeline pour voir les r\u00e9sultats"
+    },
+    "pipeline": {
+      "title": "Pipeline",
+      "addStep": "Ajouter une \u00e9tape",
+      "empty": "Ajoutez des transformations pour construire votre pipeline",
+      "run": "Ex\u00e9cuter",
+      "autoRun": "Auto-ex\u00e9cution",
+      "clear": "Vider le pipeline"
+    }
+  },
+  "transforms": {
+    "title": "Transformations",
+    "search": "Rechercher des transformations...",
+    "apply": "Appliquer",
+    "categories": {
+      "casing": "Casse",
+      "whitespace": "Espaces",
+      "lines": "Lignes",
+      "slugify": "Slugify"
+    },
+    "trim": {
+      "label": "Rogner",
+      "description": "Supprimer les espaces en d\u00e9but/fin"
+    },
+    "normalizeWhitespace": {
+      "label": "Normaliser les espaces",
+      "description": "R\u00e9duire les espaces/tabulations multiples en un seul"
+    },
+    "upper": {
+      "label": "MAJUSCULES",
+      "description": "Convertir tout le texte en majuscules"
+    },
+    "lower": {
+      "label": "minuscules",
+      "description": "Convertir tout le texte en minuscules"
+    },
+    "titleCase": {
+      "label": "Casse Titre",
+      "description": "Mettre en majuscule la premi\u00e8re lettre de chaque mot"
+    },
+    "sentence": {
+      "label": "Casse phrase",
+      "description": "Mettre en majuscule la premi\u00e8re lettre de chaque phrase"
+    },
+    "camelCase": {
+      "label": "camelCase",
+      "description": "Convertir en camelCase"
+    },
+    "snake_case": {
+      "label": "snake_case",
+      "description": "Convertir en snake_case"
+    },
+    "kebab-case": {
+      "label": "kebab-case",
+      "description": "Convertir en kebab-case"
+    },
+    "slugify": {
+      "label": "Slugify",
+      "description": "Convertir en slug compatible URL"
+    },
+    "sortLines": {
+      "label": "Trier les lignes",
+      "description": "Trier les lignes par ordre alphab\u00e9tique"
+    },
+    "uniqueLines": {
+      "label": "Lignes uniques",
+      "description": "Supprimer les lignes en double"
+    },
+    "removeEmptyLines": {
+      "label": "Supprimer les lignes vides",
+      "description": "Supprimer toutes les lignes vides"
+    },
+    "reverseLines": {
+      "label": "Inverser les lignes",
+      "description": "Inverser l'ordre des lignes"
+    },
+    "shuffleLines": {
+      "label": "M\u00e9langer les lignes",
+      "description": "R\u00e9ordonner les lignes al\u00e9atoirement"
+    },
+    "options": {
+      "mode": "Mode",
+      "both": "Les deux",
+      "start": "D\u00e9but",
+      "end": "Fin",
+      "order": "Ordre",
+      "asc": "Croissant",
+      "desc": "D\u00e9croissant",
+      "caseSensitive": "Sensible \u00e0 la casse",
+      "separator": "S\u00e9parateur"
+    }
+  },
+  "macros": {
+    "title": "Macros",
+    "save": "Enregistrer comme macro",
+    "name": "Nom de la macro",
+    "description": "Description (optionnel)",
+    "empty": "Aucune macro enregistr\u00e9e. Construisez un pipeline et sauvegardez-le comme macro.",
+    "load": "Charger",
+    "delete": "Supprimer",
+    "rename": "Renommer",
+    "duplicate": "Dupliquer",
+    "export": "Exporter",
+    "import": "Importer",
+    "exportAll": "Tout exporter",
+    "importFile": "Importer depuis un fichier",
+    "steps": "{count} \u00e9tapes",
+    "presets": "Macros pr\u00e9d\u00e9finies",
+    "loadPreset": "Charger le pr\u00e9r\u00e9glage"
+  },
+  "templates": {
+    "title": "Templates",
+    "new": "Nouveau template",
+    "name": "Nom du template",
+    "content": "Contenu du template",
+    "preview": "Aper\u00e7u",
+    "variables": "Variables",
+    "addVariable": "Ajouter une variable",
+    "key": "Cl\u00e9",
+    "value": "Valeur",
+    "empty": "Aucun template. Cr\u00e9ez-en un pour commencer.",
+    "apply": "Appliquer le template",
+    "delete": "Supprimer",
+    "duplicate": "Dupliquer",
+    "presets": {
+      "title": "Templates pr\u00e9d\u00e9finis",
+      "gitBranch": "Nom de branche Git",
+      "commitMessage": "Message de commit",
+      "filenamePack": "Pack de noms de fichier"
+    }
+  },
+  "settings": {
+    "language": "Langue",
+    "theme": "Th\u00e8me",
+    "light": "Clair",
+    "dark": "Sombre",
+    "system": "Syst\u00e8me"
+  },
+  "shortcuts": {
+    "paste": "Ctrl+V : Coller",
+    "run": "Ctrl+Entr\u00e9e : Ex\u00e9cuter",
+    "copy": "Ctrl+Maj+C : Copier la sortie"
+  }
+}

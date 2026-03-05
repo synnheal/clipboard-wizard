@@ -1,0 +1,167 @@
+{
+  "app": {
+    "title": "Clipboard Wizard",
+    "description": "Offline-first text transformation studio"
+  },
+  "nav": {
+    "workspace": "Workspace",
+    "macros": "Macros",
+    "templates": "Templates"
+  },
+  "workspace": {
+    "input": {
+      "title": "Input",
+      "placeholder": "Paste or type your text here...",
+      "paste": "Paste from clipboard",
+      "clear": "Clear"
+    },
+    "output": {
+      "title": "Output",
+      "copy": "Copy output",
+      "download": "Download",
+      "copied": "Copied!",
+      "empty": "Apply a transform or run a pipeline to see results"
+    },
+    "pipeline": {
+      "title": "Pipeline",
+      "addStep": "Add step",
+      "empty": "Add transforms to build your pipeline",
+      "run": "Run",
+      "autoRun": "Auto-run",
+      "clear": "Clear pipeline"
+    }
+  },
+  "transforms": {
+    "title": "Transforms",
+    "search": "Search transforms...",
+    "apply": "Apply",
+    "categories": {
+      "casing": "Casing",
+      "whitespace": "Whitespace",
+      "lines": "Lines",
+      "slugify": "Slugify"
+    },
+    "trim": {
+      "label": "Trim",
+      "description": "Remove leading/trailing whitespace"
+    },
+    "normalizeWhitespace": {
+      "label": "Normalize whitespace",
+      "description": "Collapse multiple spaces/tabs into one"
+    },
+    "upper": {
+      "label": "UPPERCASE",
+      "description": "Convert all text to uppercase"
+    },
+    "lower": {
+      "label": "lowercase",
+      "description": "Convert all text to lowercase"
+    },
+    "titleCase": {
+      "label": "Title Case",
+      "description": "Capitalize the first letter of each word"
+    },
+    "sentence": {
+      "label": "Sentence case",
+      "description": "Capitalize first letter of each sentence"
+    },
+    "camelCase": {
+      "label": "camelCase",
+      "description": "Convert to camelCase"
+    },
+    "snake_case": {
+      "label": "snake_case",
+      "description": "Convert to snake_case"
+    },
+    "kebab-case": {
+      "label": "kebab-case",
+      "description": "Convert to kebab-case"
+    },
+    "slugify": {
+      "label": "Slugify",
+      "description": "Convert to URL-friendly slug"
+    },
+    "sortLines": {
+      "label": "Sort lines",
+      "description": "Sort lines alphabetically"
+    },
+    "uniqueLines": {
+      "label": "Unique lines",
+      "description": "Remove duplicate lines"
+    },
+    "removeEmptyLines": {
+      "label": "Remove empty lines",
+      "description": "Delete all blank lines"
+    },
+    "reverseLines": {
+      "label": "Reverse lines",
+      "description": "Reverse the order of lines"
+    },
+    "shuffleLines": {
+      "label": "Shuffle lines",
+      "description": "Randomly reorder lines"
+    },
+    "options": {
+      "mode": "Mode",
+      "both": "Both",
+      "start": "Start",
+      "end": "End",
+      "order": "Order",
+      "asc": "Ascending",
+      "desc": "Descending",
+      "caseSensitive": "Case sensitive",
+      "separator": "Separator"
+    }
+  },
+  "macros": {
+    "title": "Macros",
+    "save": "Save as macro",
+    "name": "Macro name",
+    "description": "Description (optional)",
+    "empty": "No saved macros yet. Build a pipeline and save it as a macro.",
+    "load": "Load",
+    "delete": "Delete",
+    "rename": "Rename",
+    "duplicate": "Duplicate",
+    "export": "Export",
+    "import": "Import",
+    "exportAll": "Export all",
+    "importFile": "Import from file",
+    "steps": "{count} steps",
+    "presets": "Preset macros",
+    "loadPreset": "Load preset"
+  },
+  "templates": {
+    "title": "Templates",
+    "new": "New template",
+    "name": "Template name",
+    "content": "Template content",
+    "preview": "Preview",
+    "variables": "Variables",
+    "addVariable": "Add variable",
+    "key": "Key",
+    "value": "Value",
+    "empty": "No templates yet. Create one to get started.",
+    "apply": "Apply template",
+    "delete": "Delete",
+    "duplicate": "Duplicate",
+    "presets": {
+      "title": "Preset templates",
+      "gitBranch": "Git branch name",
+      "commitMessage": "Commit message",
+      "filenamePack": "Filename pack"
+    }
+  },
+  "settings": {
+    "language": "Language",
+    "theme": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "shortcuts": {
+    "paste": "Ctrl+V: Paste",
+    "run": "Ctrl+Enter: Run",
+    "copy": "Ctrl+Shift+C: Copy output"
+  }
+}
