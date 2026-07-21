@@ -1,25 +1,26 @@
 <div align="center">
 
-# Clipboard Wizard
+# 📋 Clipboard Wizard
 
-**A powerful text transformation pipeline that runs entirely in your browser.**
+### *A powerful text transformation pipeline that runs entirely in your browser.*
 
-*Un pipeline de transformation de texte puissant qui fonctionne entierement dans votre navigateur.*
+**English** · [🇫🇷 Français](README.fr.md)
 
-[English](#english) | [Francais](#francais)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Client-side](https://img.shields.io/badge/100%25-client--side-FF3D00?style=flat-square)
 
 </div>
 
 ---
 
-## English
 
-### What is Clipboard Wizard?
+## 📖 What is Clipboard Wizard?
 
 Clipboard Wizard is a browser-based text processing tool that lets you build custom transformation pipelines. Chain multiple text operations together — case conversion, line sorting, whitespace cleanup, slugification, and more — then run them all in one click.
 
-### Features
-
+## ✨ Features
 - **Pipeline Builder** — Chain multiple text transforms in any order using drag-and-drop
 - **20+ Built-in Transforms** — Case conversion, line operations, whitespace trimming, slugify, and more
 - **Template Engine** — Create reusable text templates with dynamic variables
@@ -30,8 +31,7 @@ Clipboard Wizard is a browser-based text processing tool that lets you build cus
 - **Dark / Light Mode** — Adapts to your preference
 - **Bilingual UI** — Full English & French interface
 
-### Tech Stack
-
+## 🧰 Tech stack
 | Layer | Technology |
 |-------|-----------|
 | Framework | Next.js 16 (App Router) |
@@ -42,8 +42,7 @@ Clipboard Wizard is a browser-based text processing tool that lets you build cus
 | i18n | next-intl |
 | Validation | Zod |
 
-### Getting Started
-
+## 🚀 Getting started
 ```bash
 npm install
 npm run dev
@@ -51,39 +50,15 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000).
 
----
-
-## Francais
-
-### Qu'est-ce que Clipboard Wizard ?
-
-Clipboard Wizard est un outil de traitement de texte dans le navigateur qui permet de construire des pipelines de transformation personnalises. Enchainez plusieurs operations — conversion de casse, tri de lignes, nettoyage des espaces, slugification, etc. — puis executez-les en un clic.
-
-### Fonctionnalites
-
-- **Constructeur de Pipeline** — Enchainez plusieurs transformations par glisser-deposer
-- **20+ Transformations** — Conversion de casse, operations sur les lignes, espaces, slug, etc.
-- **Moteur de Templates** — Creez des modeles reutilisables avec des variables dynamiques
-- **Macros** — Sauvegardez et rejouez vos sequences preferees
-- **Vue Diff** — Comparez entree et sortie cote a cote
-- **Raccourcis Clavier** — Workflow optimise pour les power-users
-- **Stockage Persistant** — Vos pipelines et templates sont sauvegardes localement
-- **Mode Sombre / Clair** — S'adapte a vos preferences
-- **Interface Bilingue** — Anglais et francais complets
-
-### Demarrage Rapide
-
-```bash
-npm install
-npm run dev
-```
-
-Ouvrez [http://localhost:3000](http://localhost:3000).
 
 ---
 
 <div align="center">
+<sub>
 
-**Built with Next.js, TypeScript & Tailwind CSS**
+Built with care by <b><a href="https://nathanfernandes.fr">Nathan Fernandes</a></b> — Founder of SYNN-IA · Dijon, France
 
+🌐 <a href="https://nathanfernandes.fr">Portfolio</a> · 💼 <a href="https://www.linkedin.com/in/nathan-fernandes-a5793b377/">LinkedIn</a> · 🐙 <a href="https://github.com/SynnIA">GitHub</a>
+
+</sub>
 </div>
